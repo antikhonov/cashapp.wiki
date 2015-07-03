@@ -1,0 +1,1 @@
+This page describes the logic of transactions in the app
