@@ -1,0 +1,1 @@
+Represents a tag that can be assigned to a transaction. Tags have a name and display name properties. Name is display name converted to lowercase. Tag names are case insensitive: you cannot have 2 tags with names "Tag 1" and "TAG 1".
